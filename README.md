@@ -5,4 +5,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/2303A52012/leetcode/tree/master/0008-string-to-integer-atoi) |
+| [3894-traffic-signal-color](https://github.com/2303A52012/leetcode/tree/master/3894-traffic-signal-color) |
+## Math
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/2303A52012/leetcode/tree/master/3894-traffic-signal-color) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/2303A52012/leetcode/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
